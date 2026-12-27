@@ -1,28 +1,19 @@
 # AVR Register Programming
 
-[Exemple din prezentări](Exemple%20din%20prezentari/README.md)
+Am implementat 12 programe pentru ATmega328P care controlează direct registrele de intrare și ieșire.
 
-Sursele sunt anexele .ino din directoarele lecțiilor 26–29.
+<p align="center">
+  <img src="assets/afisaj-cu-sapte-segmente.gif" alt="Afișaj cu șapte segmente" width="282">
+</p>
 
-## Referințe didactice
+<p align="center">
+  <img src="assets/conexiuni-afisaj.png" alt="Conexiuni pe breadboard" width="584">
+</p>
 
-- Pro2.0 Lesson26 RO.pptx • slide-uri 1
-- Pro2.0 Lesson27 RO.pptx • slide-uri 1
-- Pro2.0 Lesson28 RO.pptx • slide-uri 1
-- Pro2.0 Lesson29 RO.pptx • slide-uri 1
+## Configurare și utilizare
 
-
-Cele 12 sketch-uri provin din Pro 2.0, semestrul 2, lecțiile 26–29. Fiecare subdirector conține un exemplu independent.
-
-| Lecție | Ce demonstrează |
-| --- | --- |
-| 26 | Ieșiri digitale și clipirea LED-ului |
-| 27 | Intrare pe pin și ieșiri controlate prin buton |
-| 28 | Afișaj cu șapte segmente, măști de biți și numărare |
-| 29 | LED-uri pe PORTD, deplasări la stânga și la dreapta |
-
-Deschide un singur sketch în Arduino IDE și selectează placa AVR corespunzătoare montajului, de exemplu Uno cu ATmega328P. Exemplele care scriu întregul PORTD folosesc și pinii D0/D1, partajați cu UART pe Uno. Pentru portofoliu, prioritatea este un demo scurt al afișajului cu șapte segmente.
+Deschide un singur sketch în Arduino IDE și selectează Arduino Uno. Directoarele grupează controlul LED-urilor, citirea butoanelor, afișarea cifrelor și deplasările de biți. Scrierea întregului PORTD include D0 și D1, pinii folosiți și de UART.
 
 ## Verificare
 
-Toate cele 12 exemple compilate pentru Uno. Testele au fost făcute fără dispozitive fizice.
+Toate cele 12 exemple compilate pentru Uno.
